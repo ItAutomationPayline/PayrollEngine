@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Switch to net48 here (and in the IDE) if you want to fold this
+         straight into the existing ExcelAutomationService / QC_Automation solution. -->
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>PayrollOutputEngine</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Match whatever EPPlus version the rest of the solution already uses.
+         If you're on EPPlus 5/6/7 you'll need to set the license context once
+         at startup (ExcelPackage.LicenseContext = LicenseContext.NonCommercial / Commercial),
+         or on EPPlus 8+ via ExcelPackage.License.SetNonCommercialPersonal("Name") / SetCommercial(key).
+         Left out of Program.cs deliberately since the right call depends on your installed version. -->
+    <PackageReference Include="EPPlus" Version="6.2.10" />
+  </ItemGroup>
+
+</Project>

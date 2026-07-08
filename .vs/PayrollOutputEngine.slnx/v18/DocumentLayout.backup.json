@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PayrollOutputEngine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\engine\\outputbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\engine\\outputbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\engine\\ruleevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\engine\\ruleevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\models\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\models\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\services\\transformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\services\\transformservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\services\\sheetutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\services\\sheetutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\services\\normalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\services\\normalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\services\\configloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\services\\configloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|d:\\payrolloutputengine\\payrolloutputengine\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1779CB5C-8B8C-97A5-C6AB-5ECF94E044FA}|PayrollOutputEngine\\PayrollOutputEngine.csproj|solutionrelative:payrolloutputengine\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 308,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LookupService.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\LookupService.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Services\\LookupService.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\LookupService.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Services\\LookupService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:33:22.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SheetUtils.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\SheetUtils.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Services\\SheetUtils.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\SheetUtils.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Services\\SheetUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:33:28.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransformService.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\TransformService.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Services\\TransformService.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\TransformService.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Services\\TransformService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:33:30.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Program.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Program.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Program.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Program.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAowCcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T10:15:11.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OutputBuilder.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Engine\\OutputBuilder.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Engine\\OutputBuilder.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Engine\\OutputBuilder.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Engine\\OutputBuilder.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAUwPAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T05:23:27.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RuleEvaluator.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Engine\\RuleEvaluator.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Engine\\RuleEvaluator.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Engine\\RuleEvaluator.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Engine\\RuleEvaluator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:33:05.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Models\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Models\\MappingConfig.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Models\\MappingConfig.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Models\\MappingConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T10:24:04.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Normalizer.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\Normalizer.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Services\\Normalizer.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\Normalizer.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Services\\Normalizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:33:25.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\Logger.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Services\\Logger.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\Logger.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Services\\Logger.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T04:33:20.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfigLoader.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\ConfigLoader.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Services\\ConfigLoader.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Services\\ConfigLoader.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Services\\ConfigLoader.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAiwJcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T10:21:50.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "PayrollOutputEngine\\Models\\Enums.cs",
+              "ToolTip": "D:\\PayrollOutputEngine\\PayrollOutputEngine\\Models\\Enums.cs",
+              "RelativeToolTip": "PayrollOutputEngine\\Models\\Enums.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T10:24:01.639Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 92,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

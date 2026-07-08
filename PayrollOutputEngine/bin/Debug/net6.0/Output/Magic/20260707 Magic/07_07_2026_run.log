@@ -1,0 +1,126 @@
+07-07-2026 10:23:47 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:23:47 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:23:47 : Client detected : Magic
+07-07-2026 10:23:48 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:23:49 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 0 data row(s) (header-only).
+07-07-2026 10:23:49 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 0 data row(s) (header-only).
+07-07-2026 10:23:49 : [LEAVERS] Sheet 'Leavers Data' written with 11 data row(s).
+07-07-2026 10:23:49 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:23:49 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:23:49 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:23:49 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:23:49 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 46 data row(s).
+07-07-2026 10:23:49 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 57 total data row(s).
+07-07-2026 10:23:49 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:26:17 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:26:17 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:26:17 : Client detected : Magic
+07-07-2026 10:26:18 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:26:18 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 0 data row(s) (header-only).
+07-07-2026 10:26:18 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 0 data row(s) (header-only).
+07-07-2026 10:26:18 : [LEAVERS] Sheet 'Leavers Data' written with 11 data row(s).
+07-07-2026 10:26:18 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:26:18 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:26:18 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:26:18 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:26:18 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 46 data row(s).
+07-07-2026 10:26:18 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 57 total data row(s).
+07-07-2026 10:26:18 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:27:35 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:27:35 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:27:35 : Client detected : Magic
+07-07-2026 10:27:35 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:27:35 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 0 data row(s) (header-only).
+07-07-2026 10:27:35 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 0 data row(s) (header-only).
+07-07-2026 10:27:35 : [LEAVERS] Sheet 'Leavers Data' written with 11 data row(s).
+07-07-2026 10:27:35 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:27:35 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:27:35 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:27:35 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:27:35 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 46 data row(s).
+07-07-2026 10:27:35 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 57 total data row(s).
+07-07-2026 10:27:35 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:29:38 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:29:38 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:29:38 : Client detected : Magic
+07-07-2026 10:29:38 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:29:39 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 0 data row(s) (header-only).
+07-07-2026 10:29:39 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 0 data row(s) (header-only).
+07-07-2026 10:29:39 : [LEAVERS] Sheet 'Leavers Data' written with 11 data row(s).
+07-07-2026 10:29:39 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:29:39 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:29:39 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:29:39 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:29:39 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 46 data row(s).
+07-07-2026 10:29:39 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 57 total data row(s).
+07-07-2026 10:29:39 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:30:12 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:30:12 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:30:12 : Client detected : Magic
+07-07-2026 10:30:12 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:30:12 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 0 data row(s) (header-only).
+07-07-2026 10:30:12 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 0 data row(s) (header-only).
+07-07-2026 10:30:12 : [LEAVERS] Sheet 'Leavers Data' written with 11 data row(s).
+07-07-2026 10:30:12 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:30:12 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:30:12 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:30:12 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:30:12 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 46 data row(s).
+07-07-2026 10:30:12 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 57 total data row(s).
+07-07-2026 10:30:12 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:32:34 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:32:34 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:32:34 : Client detected : Magic
+07-07-2026 10:32:34 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:32:34 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 6 data row(s).
+07-07-2026 10:32:34 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 43 data row(s).
+07-07-2026 10:32:34 : [LEAVERS] Sheet 'Leavers Data' written with 11 data row(s).
+07-07-2026 10:32:34 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:32:34 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:32:34 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:32:34 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:32:34 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 46 data row(s).
+07-07-2026 10:32:34 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 106 total data row(s).
+07-07-2026 10:32:34 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:36:22 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:36:22 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:36:22 : Client detected : Magic
+07-07-2026 10:36:22 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:36:22 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 2 data row(s).
+07-07-2026 10:36:22 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 2 data row(s).
+07-07-2026 10:36:22 : [LEAVERS] Sheet 'Leavers Data' written with 4 data row(s).
+07-07-2026 10:36:22 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:36:22 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:36:22 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+07-07-2026 10:36:22 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:36:22 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 41 data row(s).
+07-07-2026 10:36:22 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 49 total data row(s).
+07-07-2026 10:36:22 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:37:07 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:37:07 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:37:07 : Client detected : Magic
+07-07-2026 10:37:07 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:37:08 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 2 data row(s).
+07-07-2026 10:37:08 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 2 data row(s).
+07-07-2026 10:37:08 : [LEAVERS] Sheet 'Leavers Data' written with 4 data row(s).
+07-07-2026 10:37:08 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:37:08 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:37:08 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written with 2 data row(s).
+07-07-2026 10:37:08 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:37:08 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 41 data row(s).
+07-07-2026 10:37:08 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 51 total data row(s).
+07-07-2026 10:37:08 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic
+07-07-2026 10:39:43 : Using payroll input file : Copy of Copy of Payroll Input - April  2026 (002) magic.xlsx
+07-07-2026 10:39:43 : Using mapping config file : Mapping_Config_Magic.xlsx
+07-07-2026 10:39:43 : Client detected : Magic
+07-07-2026 10:39:43 : Loaded config: 8 output definition(s), 146 column mapping(s), 0 lookup(s), 0 reference file role(s).
+07-07-2026 10:39:43 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 2 data row(s).
+07-07-2026 10:39:43 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 2 data row(s).
+07-07-2026 10:39:43 : [LEAVERS] Sheet 'Leavers Data' written with 4 data row(s).
+07-07-2026 10:39:43 : [ABSENCES] Sheet 'Absences' written with 0 data row(s) (header-only).
+07-07-2026 10:39:43 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+07-07-2026 10:39:43 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written with 2 data row(s).
+07-07-2026 10:39:43 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+07-07-2026 10:39:43 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 41 data row(s).
+07-07-2026 10:39:43 : Created '1]Magic_Converted_20260707_Payroll_Data.xlsx' with 8 sheet(s), 51 total data row(s).
+07-07-2026 10:39:43 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\Magic\20260707 Magic

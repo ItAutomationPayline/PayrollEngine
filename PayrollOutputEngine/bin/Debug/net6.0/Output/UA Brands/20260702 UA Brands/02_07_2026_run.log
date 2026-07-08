@@ -1,0 +1,14 @@
+02-07-2026 13:39:19 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+02-07-2026 13:39:19 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+02-07-2026 13:39:19 : Client detected : UA Brands
+02-07-2026 13:39:20 : Loaded config: 8 output definition(s), 225 column mapping(s), 0 lookup(s), 0 reference file role(s).
+02-07-2026 13:39:20 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+02-07-2026 13:39:20 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 10 data row(s).
+02-07-2026 13:39:20 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+02-07-2026 13:39:20 : [ABSENCES] Sheet 'Absences' written with 133 data row(s).
+02-07-2026 13:39:20 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+02-07-2026 13:39:20 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+02-07-2026 13:39:20 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+02-07-2026 13:39:20 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 283 data row(s).
+02-07-2026 13:39:20 : Created '1]UA_Brands_Converted_20260702_Payroll_Data.xlsx' with 8 sheet(s), 435 total data row(s).
+02-07-2026 13:39:20 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260702 UA Brands

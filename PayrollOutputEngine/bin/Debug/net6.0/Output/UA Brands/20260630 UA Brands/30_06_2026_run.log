@@ -1,0 +1,420 @@
+30-06-2026 14:40:53 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 14:40:53 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 14:40:53 : Client detected : UA Brands
+30-06-2026 14:40:53 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 14:40:53 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 14:40:53 : [JOINER_CHANGES] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:40:53 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 14:40:53 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 14:40:53 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 14:40:53 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 14:40:53 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 14:40:53 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 14:40:53 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:40:53 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:40:53 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 180 data row(s).
+30-06-2026 14:40:53 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 196 total data row(s).
+30-06-2026 14:40:53 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 14:41:00 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 14:41:00 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 14:41:00 : Client detected : UA Brands
+30-06-2026 14:41:00 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 14:41:00 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 14:41:00 : [JOINER_CHANGES] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:41:00 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 14:41:00 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 14:41:00 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 14:41:00 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 14:41:00 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 14:41:00 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 14:41:00 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:41:00 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:41:00 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 180 data row(s).
+30-06-2026 14:41:00 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 196 total data row(s).
+30-06-2026 14:41:00 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 14:59:56 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 14:59:56 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 14:59:56 : Client detected : UA Brands
+30-06-2026 14:59:56 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 14:59:56 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 14:59:56 : [JOINER_CHANGES] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:59:56 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 14:59:56 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 14:59:56 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 14:59:56 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 14:59:56 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 14:59:56 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 14:59:56 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:59:56 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 14:59:56 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 14:59:56 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 14:59:56 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 15:53:23 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 15:53:23 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 15:53:23 : Client detected : UA Brands
+30-06-2026 15:53:24 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 15:53:24 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 15:53:24 : [JOINER_CHANGES] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:53:24 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 15:53:24 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 15:53:24 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 15:53:24 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 15:53:24 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 15:53:24 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 15:53:24 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:53:24 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:53:24 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 15:53:24 : Main Error : Error saving file D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands\1]UA_Brands_Converted_20260630_Payroll_Data.xlsx
+30-06-2026 15:53:31 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 15:53:31 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 15:53:31 : Client detected : UA Brands
+30-06-2026 15:53:32 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 15:53:32 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 15:53:32 : [JOINER_CHANGES] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:53:32 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 15:53:32 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 15:53:32 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 15:53:32 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 15:53:32 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 15:53:32 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 15:53:32 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:53:32 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:53:32 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 15:53:32 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 15:53:32 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 15:57:05 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 15:57:05 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 15:57:05 : Client detected : UA Brands
+30-06-2026 15:57:05 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 15:57:05 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 15:57:05 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 138 data row(s).
+30-06-2026 15:57:05 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 15:57:05 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 15:57:05 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 15:57:05 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 15:57:05 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 15:57:05 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:57:05 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:57:05 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 15:57:05 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 331 total data row(s).
+30-06-2026 15:57:05 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 15:59:04 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 15:59:04 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 15:59:04 : Client detected : UA Brands
+30-06-2026 15:59:04 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 15:59:04 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 15:59:04 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 15:59:04 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 15:59:04 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 15:59:04 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 15:59:04 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 15:59:04 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 15:59:04 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:59:04 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 15:59:04 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 15:59:04 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 15:59:04 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:00:51 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:00:51 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:00:51 : Client detected : UA Brands
+30-06-2026 16:00:51 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:00:51 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:00:51 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 16:00:51 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:00:51 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:00:51 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:00:51 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:00:51 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:00:51 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:00:51 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:00:51 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:00:51 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 16:00:51 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:03:19 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:03:19 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:03:19 : Client detected : UA Brands
+30-06-2026 16:03:19 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:03:20 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:03:20 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 138 data row(s).
+30-06-2026 16:03:20 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:03:20 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:03:20 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:03:20 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:03:20 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:03:20 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:03:20 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:03:20 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:03:20 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 331 total data row(s).
+30-06-2026 16:03:20 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:09:45 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:09:45 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:09:45 : Client detected : UA Brands
+30-06-2026 16:09:45 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:09:45 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:09:45 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 16:09:45 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:09:45 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:09:45 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:09:45 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:09:45 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:09:45 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:09:45 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:09:45 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:09:45 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 16:09:45 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:13:07 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:13:07 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:13:07 : Client detected : UA Brands
+30-06-2026 16:13:07 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:13:07 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:13:07 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 8 data row(s).
+30-06-2026 16:13:07 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:13:07 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:13:07 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:13:07 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:13:07 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:13:07 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:13:07 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:13:07 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:13:08 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 201 total data row(s).
+30-06-2026 16:13:08 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:21:18 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:21:18 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:21:18 : Client detected : UA Brands
+30-06-2026 16:21:19 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:21:19 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:21:19 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 8 data row(s).
+30-06-2026 16:21:19 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:21:19 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:21:19 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:21:19 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:21:19 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:21:19 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:21:19 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:21:19 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:21:19 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 201 total data row(s).
+30-06-2026 16:21:19 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:21:47 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:21:47 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:21:47 : Client detected : UA Brands
+30-06-2026 16:21:47 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:21:48 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:21:48 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 8 data row(s).
+30-06-2026 16:21:48 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:21:48 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:21:48 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:21:48 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:21:48 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:21:48 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:21:48 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:21:48 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:21:48 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 201 total data row(s).
+30-06-2026 16:21:48 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:22:36 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:22:36 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:22:36 : Client detected : UA Brands
+30-06-2026 16:22:36 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:22:36 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:22:36 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 8 data row(s).
+30-06-2026 16:22:36 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:22:36 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:22:36 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:22:36 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:22:36 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:22:36 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:22:36 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:22:36 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:22:36 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 201 total data row(s).
+30-06-2026 16:22:36 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:32:20 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:32:20 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:32:20 : Client detected : UA Brands
+30-06-2026 16:32:21 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:32:21 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:32:21 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 8 data row(s).
+30-06-2026 16:32:21 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:32:21 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:32:21 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:32:21 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:32:21 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:32:21 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:32:21 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:32:21 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:32:21 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 201 total data row(s).
+30-06-2026 16:32:21 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 16:58:16 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 16:58:16 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 16:58:16 : Client detected : UA Brands
+30-06-2026 16:58:16 : Loaded config: 8 output definition(s), 243 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 16:58:16 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 16:58:16 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 16:58:16 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 16:58:16 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 16:58:16 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 16:58:16 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 16:58:16 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 16:58:16 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:58:16 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 16:58:16 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 16:58:16 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 16:58:16 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:00:17 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:00:17 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:00:17 : Client detected : UA Brands
+30-06-2026 17:00:18 : Loaded config: 8 output definition(s), 243 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:00:18 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:00:18 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 7 data row(s).
+30-06-2026 17:00:18 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:00:18 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:00:18 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:00:18 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:00:18 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:00:18 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:00:18 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:00:18 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:00:18 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 200 total data row(s).
+30-06-2026 17:00:18 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:00:54 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:00:54 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:00:54 : Client detected : UA Brands
+30-06-2026 17:00:54 : Loaded config: 8 output definition(s), 237 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:00:54 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:00:54 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 8 data row(s).
+30-06-2026 17:00:54 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:00:54 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:00:54 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:00:54 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:00:54 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:00:54 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:00:54 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:00:54 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:00:55 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 201 total data row(s).
+30-06-2026 17:00:55 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:08:54 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:08:54 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:08:54 : Client detected : UA Brands
+30-06-2026 17:08:54 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:08:54 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:08:54 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 9 data row(s).
+30-06-2026 17:08:54 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:08:54 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:08:54 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:08:54 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:08:55 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:08:55 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:08:55 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:08:55 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:08:55 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 202 total data row(s).
+30-06-2026 17:08:55 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:11:03 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:11:03 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:11:03 : Client detected : UA Brands
+30-06-2026 17:11:03 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:11:03 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:11:03 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 9 data row(s).
+30-06-2026 17:11:03 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:11:03 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:11:03 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:11:03 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:11:03 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:11:03 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:11:03 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:11:03 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:11:03 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 202 total data row(s).
+30-06-2026 17:11:03 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:11:58 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:11:58 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:11:58 : Client detected : UA Brands
+30-06-2026 17:11:58 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:11:58 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:11:58 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 9 data row(s).
+30-06-2026 17:11:58 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:11:58 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:11:58 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:11:58 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:11:58 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:11:58 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:11:58 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:11:58 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:11:58 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 202 total data row(s).
+30-06-2026 17:11:58 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:12:35 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:12:35 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:12:35 : Client detected : UA Brands
+30-06-2026 17:12:35 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:12:35 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:12:35 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 10 data row(s).
+30-06-2026 17:12:35 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:12:35 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:12:35 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:12:35 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:12:35 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:12:35 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:12:35 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:12:35 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:12:35 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 203 total data row(s).
+30-06-2026 17:12:35 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:20:24 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:20:24 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:20:24 : Client detected : UA Brands
+30-06-2026 17:20:24 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:20:24 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:20:24 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 10 data row(s).
+30-06-2026 17:20:24 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:20:24 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:20:24 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:20:24 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:20:24 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:20:24 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:20:24 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:20:25 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:20:25 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 203 total data row(s).
+30-06-2026 17:20:25 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:22:03 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:22:03 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:22:03 : Client detected : UA Brands
+30-06-2026 17:22:03 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:22:03 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:22:03 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 10 data row(s).
+30-06-2026 17:22:03 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:22:03 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:22:03 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:22:03 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:22:03 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:22:03 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:22:03 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:22:03 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:22:03 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 203 total data row(s).
+30-06-2026 17:22:03 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:26:12 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:26:12 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:26:12 : Client detected : UA Brands
+30-06-2026 17:26:12 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:26:12 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:26:12 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 10 data row(s).
+30-06-2026 17:26:12 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:26:12 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:26:12 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:26:12 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:26:12 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:26:12 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:26:12 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:26:12 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:26:13 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 203 total data row(s).
+30-06-2026 17:26:13 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
+30-06-2026 17:29:29 : Using payroll input file : HR Payroll Input March 26 UA Brands.xlsx
+30-06-2026 17:29:29 : Using mapping config file : Mapping_Config_UA_Brands.xlsx
+30-06-2026 17:29:29 : Client detected : UA Brands
+30-06-2026 17:29:30 : Loaded config: 8 output definition(s), 238 column mapping(s), 0 lookup(s), 0 reference file role(s).
+30-06-2026 17:29:30 : [PAYMENTS_DEDUCTIONS] Sheet 'Payments and Deductions' written with 7 data row(s).
+30-06-2026 17:29:30 : [JOINER_CHANGES] Sheet 'Joiner and Changes' written with 10 data row(s).
+30-06-2026 17:29:30 : [LEAVERS] Sheet 'Leavers Data' written with 2 data row(s).
+30-06-2026 17:29:30 : [ABSENCES] Sheet 'Absences' written (header-only by config).
+30-06-2026 17:29:30 : [ADDRESSES] Sheet 'Addresses' written (header-only by config).
+30-06-2026 17:29:30 : [BENEFICIARIES] Sheet 'Beneficiaries Data' written (header-only by config).
+30-06-2026 17:29:30 : [RELATED_PEOPLE] Sheet 'Related People' written (header-only by config).
+30-06-2026 17:29:30 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:29:30 : [VARIABLE_PAY] Note - input sheet 'Master Payroll - May 2026' not found or empty; skipped.
+30-06-2026 17:29:30 : [VARIABLE_PAY] Sheet 'Variable Pay Inputs Data' written with 184 data row(s).
+30-06-2026 17:29:30 : Created '1]UA_Brands_Converted_20260630_Payroll_Data.xlsx' with 8 sheet(s), 203 total data row(s).
+30-06-2026 17:29:30 : Automation completed. Output folder: D:\PayrollOutputEngine\PayrollOutputEngine\bin\Debug\net6.0\Output\UA Brands\20260630 UA Brands
